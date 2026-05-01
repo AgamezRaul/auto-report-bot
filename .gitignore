@@ -1,0 +1,23 @@
+# Credenciales — nunca subir
+.env
+
+# Reportes generados
+output/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
